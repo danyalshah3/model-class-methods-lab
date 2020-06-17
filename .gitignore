@@ -45,3 +45,4 @@ jspm_packages
 /tmp
 
 Gemfile.lock
+config.bat
